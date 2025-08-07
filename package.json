@@ -1,0 +1,15 @@
+{
+  "InvitesSignin": {
+    "name": "药丸论坛签到",
+    "description": "自动完成药丸论坛每日签到",
+    "labels": "签到,药丸",
+    "version": "1.0.0",
+    "icon": "https://raw.githubusercontent.com/QYG2297248353/MoviePilot-Plugins/master/icons/invites.png",
+    "author": "QYG2297248353",
+    "level": 2,
+    "v2": true,
+    "history": {
+      "v1.0.0": "签到插件上线"
+    }
+  }
+} 
